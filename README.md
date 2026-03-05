@@ -14,3 +14,5 @@ Output
 ```
 
 _© 2022 XYZ, Inc._
+This line was added to fix a small typo for the Git merge lab.
+
